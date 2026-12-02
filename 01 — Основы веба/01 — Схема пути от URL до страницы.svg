@@ -16,7 +16,7 @@
   </defs>
   <rect width="1080" height="1180" fill="#ffffff"/>
   <text x="40" y="50" class="h">Путь от введённого URL до страницы на экране</text>
-  <text x="40" y="78" class="ts">Синий — браузер, зелёный — сервер, жёлтый — сеть/DNS</text>
+  <text x="39" y="78" class="ts">Синий — браузер, зелёный — сервер, жёлтый — сеть/DNS</text>
 
   <rect x="300" y="110" width="480" height="62" class="box"/>
   <text x="324" y="136" class="t">1. Пользователь вводит URL в браузер</text>
